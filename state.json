@@ -7,6 +7,51 @@
  },
  "_changes": [
   {
+   "ts": "2026-12-02T10:34:17+00:00",
+   "sku": "N70168416V",
+   "name": "WHOOP Life",
+   "site": "Amazon Canada",
+   "old": 439.0,
+   "new": 499.99,
+   "currency": "CAD"
+  },
+  {
+   "ts": "2026-12-02T10:34:17+00:00",
+   "sku": "N70168418V",
+   "name": "WHOOP Peak",
+   "site": "Amazon Canada",
+   "old": 289.0,
+   "new": 329.99,
+   "currency": "CAD"
+  },
+  {
+   "ts": "2026-12-02T10:34:17+00:00",
+   "sku": "N70168416V",
+   "name": "WHOOP Life",
+   "site": "Amazon USA",
+   "old": 299.0,
+   "new": 359.0,
+   "currency": "USD"
+  },
+  {
+   "ts": "2026-12-02T10:34:17+00:00",
+   "sku": "N70168418V",
+   "name": "WHOOP Peak",
+   "site": "Amazon USA",
+   "old": 199.0,
+   "new": 239.0,
+   "currency": "USD"
+  },
+  {
+   "ts": "2026-12-02T10:34:17+00:00",
+   "sku": "N70168417V",
+   "name": "WHOOP One",
+   "site": "Amazon USA",
+   "old": 189.0,
+   "new": 199.0,
+   "currency": "USD"
+  },
+  {
    "ts": "2026-12-02T07:17:36+00:00",
    "sku": "N70168416V",
    "name": "WHOOP Life",
@@ -320,51 +365,6 @@
    "old": 9.67,
    "new": 59.0,
    "currency": "CAD"
-  },
-  {
-   "ts": "2026-11-30T13:20:50+00:00",
-   "sku": "N70168417V",
-   "name": "WHOOP One",
-   "site": "Best Buy Canada",
-   "old": 9.67,
-   "new": 289.0,
-   "currency": "CAD"
-  },
-  {
-   "ts": "2026-11-30T12:02:06+00:00",
-   "sku": "N70168416V",
-   "name": "WHOOP Life",
-   "site": "Best Buy Canada",
-   "old": 59.0,
-   "new": 289.0,
-   "currency": "CAD"
-  },
-  {
-   "ts": "2026-11-30T12:02:06+00:00",
-   "sku": "N70168418V",
-   "name": "WHOOP Peak",
-   "site": "Best Buy Canada",
-   "old": 439.0,
-   "new": 9.67,
-   "currency": "CAD"
-  },
-  {
-   "ts": "2026-11-30T12:02:06+00:00",
-   "sku": "N70168417V",
-   "name": "WHOOP One",
-   "site": "Best Buy Canada",
-   "old": 289.0,
-   "new": 9.67,
-   "currency": "CAD"
-  },
-  {
-   "ts": "2026-11-30T10:23:19+00:00",
-   "sku": "N70168416V",
-   "name": "WHOOP Life",
-   "site": "Best Buy Canada",
-   "old": 289.0,
-   "new": 59.0,
-   "currency": "CAD"
   }
  ],
  "noonAED|N70168417V": {
@@ -373,7 +373,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T07:17:36+00:00"
+  "ts": "2026-12-02T10:34:17+00:00"
  },
  "noonAED|N70168418V": {
   "fails": 0,
@@ -381,7 +381,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T07:17:36+00:00"
+  "ts": "2026-12-02T10:34:17+00:00"
  },
  "noonAED|N70168416V": {
   "fails": 0,
@@ -389,10 +389,10 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T07:17:36+00:00"
+  "ts": "2026-12-02T10:34:17+00:00"
  },
  "amAEAED|N70168417V": {
-  "fails": 4,
+  "fails": 5,
   "local": 699.0,
   "currency": "AED",
   "instock": true,
@@ -400,7 +400,7 @@
   "ts": "2026-12-01T21:57:50+00:00"
  },
  "amAEAED|N70168418V": {
-  "fails": 2,
+  "fails": 3,
   "local": 764.0,
   "currency": "AED",
   "instock": true,
@@ -408,7 +408,7 @@
   "ts": "2026-12-02T02:00:53+00:00"
  },
  "amAEAED|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 1149.0,
   "currency": "AED",
   "instock": true,
@@ -416,66 +416,69 @@
   "ts": "2026-12-02T07:17:36+00:00"
  },
  "amUS|N70168417V": {
-  "fails": 1,
-  "local": 189.0,
-  "currency": "USD",
-  "instock": true,
-  "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00"
- },
- "amUS|N70168418V": {
-  "fails": 1,
+  "fails": 0,
   "local": 199.0,
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00"
+  "ts": "2026-12-02T10:34:17+00:00",
+  "prev": 189.0
  },
- "amUS|N70168416V": {
-  "fails": 1,
-  "local": 299.0,
+ "amUS|N70168418V": {
+  "fails": 0,
+  "local": 239.0,
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00"
+  "ts": "2026-12-02T10:34:17+00:00",
+  "prev": 199.0
+ },
+ "amUS|N70168416V": {
+  "fails": 0,
+  "local": 359.0,
+  "currency": "USD",
+  "instock": true,
+  "src": "page",
+  "ts": "2026-12-02T10:34:17+00:00",
+  "prev": 299.0
  },
  "amCACAD|N70168417V": {
-  "fails": 1,
+  "fails": 0,
   "local": 259.0,
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00"
+  "ts": "2026-12-02T10:34:17+00:00"
  },
  "amCACAD|N70168418V": {
-  "fails": 1,
-  "local": 289.0,
+  "fails": 0,
+  "local": 329.99,
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00",
-  "prev": 269.99
+  "ts": "2026-12-02T10:34:17+00:00",
+  "prev": 289.0
  },
  "amCACAD|N70168416V": {
-  "fails": 1,
-  "local": 439.0,
+  "fails": 0,
+  "local": 499.99,
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-02T04:20:00+00:00",
-  "prev": 399.99
+  "ts": "2026-12-02T10:34:17+00:00",
+  "prev": 439.0
  },
  "bbUS|N70168417V": {
-  "fails": 214
+  "fails": 215
  },
  "bbUS|N70168418V": {
-  "fails": 214
+  "fails": 215
  },
  "bbUS|N70168416V": {
-  "fails": 214
+  "fails": 215
  },
  "bbCACAD|N70168417V": {
-  "fails": 0,
+  "fails": 1,
   "local": 349.0,
   "currency": "CAD",
   "instock": true,
@@ -484,7 +487,7 @@
   "prev": 29.99
  },
  "bbCACAD|N70168418V": {
-  "fails": 0,
+  "fails": 1,
   "local": 529.0,
   "currency": "CAD",
   "instock": true,
@@ -493,7 +496,7 @@
   "prev": 29.99
  },
  "bbCACAD|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 349.0,
   "currency": "CAD",
   "instock": true,
@@ -502,21 +505,21 @@
   "prev": 29.99
  },
  "wmUS|N70168417V": {
-  "fails": 214
+  "fails": 215
  },
  "wmUS|N70168418V": {
-  "fails": 214
+  "fails": 215
  },
  "wmUS|N70168416V": {
-  "fails": 214
+  "fails": 215
  },
  "wmCA|N70168417V": {
-  "fails": 214
+  "fails": 215
  },
  "wmCA|N70168418V": {
-  "fails": 214
+  "fails": 215
  },
  "wmCA|N70168416V": {
-  "fails": 214
+  "fails": 215
  }
 }
