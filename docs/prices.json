@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:45:11+00:00",
+ "updated": "2026-12-03T12:22:35+00:00",
  "rates": {
   "AED": 3.6725,
   "CAD": 1.42381,
@@ -58,7 +58,7 @@
      "currency": "AED",
      "usd": 190.33,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
      "prev": null
     },
@@ -75,7 +75,7 @@
      "local": 199.0,
      "currency": "USD",
      "usd": 199.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": 189.0
@@ -84,7 +84,7 @@
      "local": 259.0,
      "currency": "CAD",
      "usd": 181.91,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": null
@@ -99,13 +99,13 @@
      "prev": null
     },
     "bbCACAD": {
-     "local": 349.0,
+     "local": 59.0,
      "currency": "CAD",
-     "usd": 245.12,
+     "usd": 41.44,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
-     "prev": 59.0
+     "prev": 349.0
     },
     "wmUS": {
      "local": null,
@@ -136,7 +136,7 @@
      "currency": "AED",
      "usd": 208.03,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
      "prev": null
     },
@@ -153,7 +153,7 @@
      "local": 239.0,
      "currency": "USD",
      "usd": 239.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": 199.0
@@ -162,7 +162,7 @@
      "local": 349.0,
      "currency": "CAD",
      "usd": 245.12,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": 329.99
@@ -181,7 +181,7 @@
      "currency": "CAD",
      "usd": 371.54,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
      "prev": 59.0
     },
@@ -214,7 +214,7 @@
      "currency": "AED",
      "usd": 312.87,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
      "prev": null
     },
@@ -231,7 +231,7 @@
      "local": 359.0,
      "currency": "USD",
      "usd": 359.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": 299.0
@@ -240,7 +240,7 @@
      "local": 499.99,
      "currency": "CAD",
      "usd": 351.16,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-03T09:45:11+00:00",
      "src": "page",
      "prev": 439.0
@@ -259,7 +259,7 @@
      "currency": "CAD",
      "usd": 245.12,
      "status": "ok",
-     "ts": "2026-12-03T09:45:11+00:00",
+     "ts": "2026-12-03T12:22:35+00:00",
      "src": "page",
      "prev": 59.0
     },
@@ -285,6 +285,15 @@
   }
  ],
  "changes": [
+  {
+   "ts": "2026-12-03T12:22:35+00:00",
+   "sku": "N70168417V",
+   "name": "WHOOP One",
+   "site": "Best Buy Canada",
+   "old": 349.0,
+   "new": 59.0,
+   "currency": "CAD"
+  },
   {
    "ts": "2026-12-03T06:21:07+00:00",
    "sku": "N70168416V",
@@ -410,15 +419,6 @@
    "old": 699.0,
    "new": 919.0,
    "currency": "AED"
-  },
-  {
-   "ts": "2026-12-02T13:07:45+00:00",
-   "sku": "N70168416V",
-   "name": "WHOOP Life",
-   "site": "Best Buy Canada",
-   "old": 349.0,
-   "new": 59.0,
-   "currency": "CAD"
   }
  ]
 }
