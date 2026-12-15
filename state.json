@@ -1,8 +1,8 @@
 {
  "rates": {
   "AED": 3.6725,
-  "CAD": 1.437478,
-  "GBP": 0.77397,
+  "CAD": 1.442386,
+  "GBP": 0.777627,
   "USD": 1
  },
  "_changes": [
@@ -373,7 +373,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00"
+  "ts": "2026-12-15T01:36:18+00:00"
  },
  "noonAED|N70168418V": {
   "fails": 0,
@@ -381,7 +381,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00"
+  "ts": "2026-12-15T01:36:18+00:00"
  },
  "noonAED|N70168416V": {
   "fails": 0,
@@ -389,10 +389,10 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00"
+  "ts": "2026-12-15T01:36:18+00:00"
  },
  "amAEAED|N70168417V": {
-  "fails": 15,
+  "fails": 16,
   "local": 699.0,
   "currency": "AED",
   "instock": true,
@@ -401,7 +401,7 @@
   "prev": 41.3
  },
  "amAEAED|N70168418V": {
-  "fails": 2,
+  "fails": 3,
   "local": 827.0,
   "currency": "AED",
   "instock": true,
@@ -410,7 +410,7 @@
   "prev": 41.3
  },
  "amAEAED|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 1241.0,
   "currency": "AED",
   "instock": true,
@@ -424,7 +424,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 189.0
  },
  "amUS|N70168418V": {
@@ -433,7 +433,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 199.0
  },
  "amUS|N70168416V": {
@@ -442,7 +442,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 359.0
  },
  "amCACAD|N70168417V": {
@@ -451,10 +451,10 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00"
+  "ts": "2026-12-15T01:36:18+00:00"
  },
  "amCACAD|N70168418V": {
-  "fails": 6,
+  "fails": 7,
   "local": 349.0,
   "currency": "CAD",
   "instock": true,
@@ -463,7 +463,7 @@
   "prev": 329.99
  },
  "amCACAD|N70168416V": {
-  "fails": 8,
+  "fails": 9,
   "local": 529.0,
   "currency": "CAD",
   "instock": true,
@@ -472,13 +472,13 @@
   "prev": 499.99
  },
  "bbUS|N70168417V": {
-  "fails": 395
+  "fails": 396
  },
  "bbUS|N70168418V": {
-  "fails": 395
+  "fails": 396
  },
  "bbUS|N70168416V": {
-  "fails": 395
+  "fails": 396
  },
  "bbCACAD|N70168417V": {
   "fails": 0,
@@ -486,7 +486,7 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 349.93
  },
  "bbCACAD|N70168418V": {
@@ -495,7 +495,7 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 529.93
  },
  "bbCACAD|N70168416V": {
@@ -504,25 +504,25 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-14T23:29:07+00:00",
+  "ts": "2026-12-15T01:36:18+00:00",
   "prev": 349.93
  },
  "wmUS|N70168417V": {
-  "fails": 395
+  "fails": 396
  },
  "wmUS|N70168418V": {
-  "fails": 395
+  "fails": 396
  },
  "wmUS|N70168416V": {
-  "fails": 395
+  "fails": 396
  },
  "wmCA|N70168417V": {
-  "fails": 395
+  "fails": 396
  },
  "wmCA|N70168418V": {
-  "fails": 395
+  "fails": 396
  },
  "wmCA|N70168416V": {
-  "fails": 395
+  "fails": 396
  }
 }
