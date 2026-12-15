@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:43:49+00:00",
+ "updated": "2026-12-15T07:54:50+00:00",
  "rates": {
   "AED": 3.6725,
   "CAD": 1.442386,
@@ -58,7 +58,7 @@
      "currency": "AED",
      "usd": 190.33,
      "status": "ok",
-     "ts": "2026-12-15T05:43:49+00:00",
+     "ts": "2026-12-15T07:54:50+00:00",
      "src": "page",
      "prev": null
     },
@@ -66,7 +66,7 @@
      "local": 699.0,
      "currency": "AED",
      "usd": 190.33,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 41.3
@@ -75,7 +75,7 @@
      "local": 199.0,
      "currency": "USD",
      "usd": 199.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 189.0
@@ -84,7 +84,7 @@
      "local": 259.0,
      "currency": "CAD",
      "usd": 179.56,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": null
@@ -136,7 +136,7 @@
      "currency": "AED",
      "usd": 208.03,
      "status": "ok",
-     "ts": "2026-12-15T05:43:49+00:00",
+     "ts": "2026-12-15T07:54:50+00:00",
      "src": "page",
      "prev": null
     },
@@ -144,7 +144,7 @@
      "local": 827.0,
      "currency": "AED",
      "usd": 225.19,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 41.3
@@ -153,7 +153,7 @@
      "local": 203.0,
      "currency": "USD",
      "usd": 203.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 199.0
@@ -162,7 +162,7 @@
      "local": 329.99,
      "currency": "CAD",
      "usd": 228.78,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 349.0
@@ -214,7 +214,7 @@
      "currency": "AED",
      "usd": 312.87,
      "status": "ok",
-     "ts": "2026-12-15T05:43:49+00:00",
+     "ts": "2026-12-15T07:54:50+00:00",
      "src": "page",
      "prev": null
     },
@@ -222,7 +222,7 @@
      "local": 1241.0,
      "currency": "AED",
      "usd": 337.92,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 41.3
@@ -231,7 +231,7 @@
      "local": 305.0,
      "currency": "USD",
      "usd": 305.0,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 359.0
@@ -240,7 +240,7 @@
      "local": 529.0,
      "currency": "CAD",
      "usd": 366.75,
-     "status": "ok",
+     "status": "error",
      "ts": "2026-12-15T05:43:49+00:00",
      "src": "page",
      "prev": 499.99
