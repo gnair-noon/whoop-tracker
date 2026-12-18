@@ -7,6 +7,24 @@
  },
  "_changes": [
   {
+   "ts": "2026-12-18T06:56:27+00:00",
+   "sku": "N70168418V",
+   "name": "WHOOP Peak",
+   "site": "Best Buy Canada",
+   "old": 59.0,
+   "new": 449.0,
+   "currency": "CAD"
+  },
+  {
+   "ts": "2026-12-18T06:56:27+00:00",
+   "sku": "N70168417V",
+   "name": "WHOOP One",
+   "site": "Best Buy Canada",
+   "old": 59.0,
+   "new": 296.0,
+   "currency": "CAD"
+  },
+  {
    "ts": "2026-12-18T05:42:11+00:00",
    "sku": "N70168416V",
    "name": "WHOOP Life",
@@ -347,24 +365,6 @@
    "old": 29.99,
    "new": 449.0,
    "currency": "CAD"
-  },
-  {
-   "ts": "2026-12-17T10:43:24+00:00",
-   "sku": "N70168416V",
-   "name": "WHOOP Life",
-   "site": "Best Buy Canada",
-   "old": 296.0,
-   "new": 29.99,
-   "currency": "CAD"
-  },
-  {
-   "ts": "2026-12-17T10:43:24+00:00",
-   "sku": "N70168418V",
-   "name": "WHOOP Peak",
-   "site": "Best Buy Canada",
-   "old": 449.0,
-   "new": 29.99,
-   "currency": "CAD"
   }
  ],
  "noonAED|N70168417V": {
@@ -373,7 +373,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00"
+  "ts": "2026-12-18T06:56:27+00:00"
  },
  "noonAED|N70168418V": {
   "fails": 0,
@@ -381,7 +381,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00"
+  "ts": "2026-12-18T06:56:27+00:00"
  },
  "noonAED|N70168416V": {
   "fails": 0,
@@ -389,10 +389,10 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00"
+  "ts": "2026-12-18T06:56:27+00:00"
  },
  "amAEAED|N70168417V": {
-  "fails": 5,
+  "fails": 6,
   "local": 699.0,
   "currency": "AED",
   "instock": true,
@@ -401,7 +401,7 @@
   "prev": 41.3
  },
  "amAEAED|N70168418V": {
-  "fails": 12,
+  "fails": 13,
   "local": 827.0,
   "currency": "AED",
   "instock": true,
@@ -410,12 +410,12 @@
   "prev": 41.3
  },
  "amAEAED|N70168416V": {
-  "fails": 7,
+  "fails": 0,
   "local": 1241.0,
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-17T22:37:16+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 41.3
  },
  "amUS|N70168417V": {
@@ -424,7 +424,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 189.0
  },
  "amUS|N70168418V": {
@@ -433,7 +433,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 199.0
  },
  "amUS|N70168416V": {
@@ -442,7 +442,7 @@
   "currency": "USD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 359.0
  },
  "amCACAD|N70168417V": {
@@ -451,7 +451,7 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00"
+  "ts": "2026-12-18T06:56:27+00:00"
  },
  "amCACAD|N70168418V": {
   "fails": 0,
@@ -459,7 +459,7 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 349.0
  },
  "amCACAD|N70168416V": {
@@ -468,35 +468,35 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 529.0
  },
  "bbUS|N70168417V": {
-  "fails": 460
+  "fails": 461
  },
  "bbUS|N70168418V": {
-  "fails": 460
+  "fails": 461
  },
  "bbUS|N70168416V": {
-  "fails": 460
+  "fails": 461
  },
  "bbCACAD|N70168417V": {
   "fails": 0,
-  "local": 59.0,
+  "local": 296.0,
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
-  "prev": 29.99
+  "ts": "2026-12-18T06:56:27+00:00",
+  "prev": 59.0
  },
  "bbCACAD|N70168418V": {
   "fails": 0,
-  "local": 59.0,
+  "local": 449.0,
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
-  "prev": 29.99
+  "ts": "2026-12-18T06:56:27+00:00",
+  "prev": 59.0
  },
  "bbCACAD|N70168416V": {
   "fails": 0,
@@ -504,25 +504,25 @@
   "currency": "CAD",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-18T05:42:11+00:00",
+  "ts": "2026-12-18T06:56:27+00:00",
   "prev": 29.99
  },
  "wmUS|N70168417V": {
-  "fails": 460
+  "fails": 461
  },
  "wmUS|N70168418V": {
-  "fails": 460
+  "fails": 461
  },
  "wmUS|N70168416V": {
-  "fails": 460
+  "fails": 461
  },
  "wmCA|N70168417V": {
-  "fails": 460
+  "fails": 461
  },
  "wmCA|N70168418V": {
-  "fails": 460
+  "fails": 461
  },
  "wmCA|N70168416V": {
-  "fails": 460
+  "fails": 461
  }
 }
