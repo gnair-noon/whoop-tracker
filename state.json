@@ -7,6 +7,15 @@
  },
  "_changes": [
   {
+   "ts": "2026-12-20T04:40:16+00:00",
+   "sku": "N70168417V",
+   "name": "WHOOP One",
+   "site": "Amazon UAE",
+   "old": 699.0,
+   "new": 827.0,
+   "currency": "AED"
+  },
+  {
    "ts": "2026-12-20T03:40:28+00:00",
    "sku": "N70168416V",
    "name": "WHOOP Life",
@@ -356,15 +365,6 @@
    "old": 29.99,
    "new": 296.0,
    "currency": "CAD"
-  },
-  {
-   "ts": "2026-12-19T04:40:26+00:00",
-   "sku": "N70168416V",
-   "name": "WHOOP Life",
-   "site": "Best Buy Canada",
-   "old": 59.0,
-   "new": 259.0,
-   "currency": "CAD"
   }
  ],
  "noonAED|N70168417V": {
@@ -373,7 +373,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-20T03:40:28+00:00"
+  "ts": "2026-12-20T04:40:16+00:00"
  },
  "noonAED|N70168418V": {
   "fails": 0,
@@ -381,7 +381,7 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-20T03:40:28+00:00"
+  "ts": "2026-12-20T04:40:16+00:00"
  },
  "noonAED|N70168416V": {
   "fails": 0,
@@ -389,37 +389,37 @@
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-20T03:40:28+00:00"
+  "ts": "2026-12-20T04:40:16+00:00"
  },
  "amAEAED|N70168417V": {
-  "fails": 1,
-  "local": 699.0,
-  "currency": "AED",
-  "instock": true,
-  "src": "page",
-  "ts": "2026-12-20T02:40:28+00:00",
-  "prev": 827.0
- },
- "amAEAED|N70168418V": {
-  "fails": 2,
+  "fails": 0,
   "local": 827.0,
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-20T01:47:12+00:00",
+  "ts": "2026-12-20T04:40:16+00:00",
+  "prev": 699.0
+ },
+ "amAEAED|N70168418V": {
+  "fails": 0,
+  "local": 827.0,
+  "currency": "AED",
+  "instock": true,
+  "src": "page",
+  "ts": "2026-12-20T04:40:16+00:00",
   "prev": 41.3
  },
  "amAEAED|N70168416V": {
-  "fails": 8,
+  "fails": 0,
   "local": 1241.0,
   "currency": "AED",
   "instock": true,
   "src": "page",
-  "ts": "2026-12-19T19:35:12+00:00",
+  "ts": "2026-12-20T04:40:16+00:00",
   "prev": 827.0
  },
  "amUS|N70168417V": {
-  "fails": 0,
+  "fails": 1,
   "local": 199.0,
   "currency": "USD",
   "instock": true,
@@ -428,7 +428,7 @@
   "prev": 189.0
  },
  "amUS|N70168418V": {
-  "fails": 0,
+  "fails": 1,
   "local": 203.0,
   "currency": "USD",
   "instock": true,
@@ -437,7 +437,7 @@
   "prev": 199.0
  },
  "amUS|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 305.0,
   "currency": "USD",
   "instock": true,
@@ -446,7 +446,7 @@
   "prev": 359.0
  },
  "amCACAD|N70168417V": {
-  "fails": 0,
+  "fails": 1,
   "local": 259.0,
   "currency": "CAD",
   "instock": true,
@@ -454,7 +454,7 @@
   "ts": "2026-12-20T03:40:28+00:00"
  },
  "amCACAD|N70168418V": {
-  "fails": 0,
+  "fails": 1,
   "local": 296.0,
   "currency": "CAD",
   "instock": true,
@@ -463,7 +463,7 @@
   "prev": 349.0
  },
  "amCACAD|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 449.0,
   "currency": "CAD",
   "instock": true,
@@ -472,16 +472,16 @@
   "prev": 529.0
  },
  "bbUS|N70168417V": {
-  "fails": 506
+  "fails": 507
  },
  "bbUS|N70168418V": {
-  "fails": 506
+  "fails": 507
  },
  "bbUS|N70168416V": {
-  "fails": 506
+  "fails": 507
  },
  "bbCACAD|N70168417V": {
-  "fails": 0,
+  "fails": 1,
   "local": 59.0,
   "currency": "CAD",
   "instock": true,
@@ -490,7 +490,7 @@
   "prev": 29.99
  },
  "bbCACAD|N70168418V": {
-  "fails": 0,
+  "fails": 1,
   "local": 59.0,
   "currency": "CAD",
   "instock": true,
@@ -499,7 +499,7 @@
   "prev": 49.0
  },
  "bbCACAD|N70168416V": {
-  "fails": 0,
+  "fails": 1,
   "local": 59.0,
   "currency": "CAD",
   "instock": true,
@@ -508,21 +508,21 @@
   "prev": 29.99
  },
  "wmUS|N70168417V": {
-  "fails": 506
+  "fails": 507
  },
  "wmUS|N70168418V": {
-  "fails": 506
+  "fails": 507
  },
  "wmUS|N70168416V": {
-  "fails": 506
+  "fails": 507
  },
  "wmCA|N70168417V": {
-  "fails": 506
+  "fails": 507
  },
  "wmCA|N70168418V": {
-  "fails": 506
+  "fails": 507
  },
  "wmCA|N70168416V": {
-  "fails": 506
+  "fails": 507
  }
 }
